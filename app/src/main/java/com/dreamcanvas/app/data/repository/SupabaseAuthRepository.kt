@@ -2,9 +2,10 @@ package com.dreamcanvas.app.data.repository
 
 import com.dreamcanvas.app.domain.repository.AuthRepository
 import io.github.jan.supabase.SupabaseClient
-import io.github.jan.supabase.gotrue.auth
-import io.github.jan.supabase.gotrue.providers.Anonymous
-import io.github.jan.supabase.gotrue.providers.builtin.Email
+import io.github.jan.supabase.auth.auth
+import io.github.jan.supabase.auth.providers.builtin.Email
+import io.github.jan.supabase.auth.providers.Google
+import io.github.jan.supabase.auth.status.SessionStatus
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import javax.inject.Inject
@@ -14,7 +15,7 @@ class SupabaseAuthRepository @Inject constructor(
 ) : AuthRepository {
 
     override val isUserLoggedIn: Flow<Boolean> = supabase.auth.sessionStatus.map {
-        it is io.github.jan.supabase.gotrue.SessionStatus.Authenticated
+        it is SessionStatus.Authenticated
     }
 
     override val currentUserId: String?
@@ -26,7 +27,7 @@ class SupabaseAuthRepository @Inject constructor(
 
     override suspend fun signInAnonymously(): Result<Unit> {
         return try {
-            supabase.auth.signInWith(Anonymous)
+            supabase.auth.signInAnonymously()
             Result.success(Unit)
         } catch (e: Exception) {
             Result.failure(e)
@@ -59,5 +60,14 @@ class SupabaseAuthRepository @Inject constructor(
 
     override suspend fun signOut() {
         supabase.auth.signOut()
+    }
+
+    override suspend fun signInWithGoogle(): Result<Unit> {
+        return try {
+            supabase.auth.signInWith(Google)
+            Result.success(Unit)
+        } catch (e: Exception) {
+            Result.failure(e)
+        }
     }
 }

@@ -6,12 +6,17 @@ import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Update
+import androidx.room.Transaction
 import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface DreamDao {
     @Query("SELECT * FROM dreams ORDER BY createdAt DESC")
     fun getAllDreams(): Flow<List<DreamEntity>>
+
+    @Transaction
+    @Query("SELECT * FROM dreams ORDER BY createdAt DESC")
+    fun getDreamsWithImages(): Flow<List<DreamWithImages>>
 
     @Query("SELECT * FROM dreams WHERE id = :id")
     suspend fun getDreamById(id: String): DreamEntity?

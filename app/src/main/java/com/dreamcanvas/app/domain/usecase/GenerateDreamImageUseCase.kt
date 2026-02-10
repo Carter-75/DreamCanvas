@@ -33,8 +33,13 @@ class GenerateDreamImageUseCase @Inject constructor(
         }
 
         // 2. Refine Prompt (Simple concatenation for now, could use AI to refine)
+        // 2. Refine Prompt
         val finalPrompt = if (isRefinementEnabled) {
-            "A surreal, dreamlike scene of $prompt, ethereal lighting, vibrant colors, in the style of Salvador Dalí, high detail"
+            val refinementResult = imageGenerationRepository.refinePrompt(prompt, settings.aiProvider, apiKey)
+            refinementResult.getOrElse {
+                // Fallback to simple template if refinement fails
+                "A surreal, dreamlike scene of $prompt, ethereal lighting, vibrant colors, in the style of Salvador Dalí, high detail"
+            }
         } else {
             prompt
         }
@@ -50,12 +55,12 @@ class GenerateDreamImageUseCase @Inject constructor(
                 userSettingsRepository.decrementFreeGenerations(userId)
             }
 
-            // 5. Save to DB (TODO: Download and save to Supabase Storage, for now just save URL)
-            // We need to fetch the dream to ensure it exists, done by repo
-            // Implementation of saving the image entity is usually done in the Repo or here. 
-            // Let's assume we just return the URL and the ViewModel handles saving for now, 
-            // or we add a saveImage method to DreamRepository.
-            // Ideally: dreamRepository.saveGeneratedImage(...)
+            // 5. Save to DB (Local first)
+            // Note: UseCase received "dreamId". If it's "TEMPORARY", we might need to handle it.
+            // But assuming we have a real dreamId (saved before generation), we save it.
+            if (dreamId != "TEMPORARY") {
+                 dreamRepository.saveGeneratedImage(dreamId, finalPrompt, imageUrl)
+            }
         }
 
         return result

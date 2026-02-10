@@ -1,7 +1,7 @@
 package com.dreamcanvas.app.domain.model
 
 enum class AIProvider {
-    OPENAI, BANANA
+    OPENAI, GOOGLE
 }
 
 data class UserSettings(

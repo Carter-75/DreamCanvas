@@ -10,6 +10,12 @@ interface OpenAIApi {
         @Header("Authorization") apiKey: String,
         @Body request: OpenAIImageRequest
     ): OpenAIImageResponse
+
+    @POST("v1/chat/completions")
+    suspend fun generateCompletion(
+        @Header("Authorization") apiKey: String,
+        @Body request: OpenAIChatRequest
+    ): OpenAIChatResponse
 }
 
 data class OpenAIImageRequest(
@@ -28,4 +34,22 @@ data class OpenAIImageResponse(
 data class OpenAIImageResult(
     val url: String?,
     val revised_prompt: String?
+)
+
+data class OpenAIChatRequest(
+    val model: String = "gpt-4o",
+    val messages: List<OpenAIMessage>
+)
+
+data class OpenAIMessage(
+    val role: String,
+    val content: String
+)
+
+data class OpenAIChatResponse(
+    val choices: List<OpenAIChoice>
+)
+
+data class OpenAIChoice(
+    val message: OpenAIMessage
 )

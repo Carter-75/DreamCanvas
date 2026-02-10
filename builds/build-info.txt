@@ -1,0 +1,9 @@
+﻿Build Information
+==================
+Build Date: 2026-02-09_20-51-18
+Version Code: 22
+Version Name: 1.21
+
+Files Generated:
+- app-release.aab (Android App Bundle)
+- app-release.apk (Android Package)

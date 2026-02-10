@@ -8,4 +8,10 @@ interface ImageGenerationRepository {
         provider: AIProvider,
         apiKey: String
     ): Result<String> // Returns URL
+
+    suspend fun refinePrompt(
+        originalPrompt: String,
+        provider: AIProvider,
+        apiKey: String
+    ): Result<String>
 }

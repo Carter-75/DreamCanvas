@@ -39,21 +39,20 @@ fun SettingsScreen(
                 .padding(paddingValues)
                 .padding(16.dp)
         ) {
-            Text("AI Generator Provider", style = MaterialTheme.typography.titleMedium)
             Row {
                 RadioButton(
                     selected = uiState.provider == AIProvider.OPENAI,
                     onClick = { viewModel.onEvent(SettingsEvent.ProviderChanged(AIProvider.OPENAI)) }
                 )
                 Text("OpenAI (DALL-E)", modifier = Modifier.padding(top = 12.dp))
-                
-                Spacer(modifier = Modifier.width(16.dp))
-                
+            }
+
+            Row {
                 RadioButton(
-                    selected = uiState.provider == AIProvider.BANANA,
-                    onClick = { viewModel.onEvent(SettingsEvent.ProviderChanged(AIProvider.BANANA)) }
+                    selected = uiState.provider == AIProvider.GOOGLE,
+                    onClick = { viewModel.onEvent(SettingsEvent.ProviderChanged(AIProvider.GOOGLE)) }
                 )
-                Text("Banana.dev", modifier = Modifier.padding(top = 12.dp))
+                Text("Google (Imagen)", modifier = Modifier.padding(top = 12.dp))
             }
 
             Spacer(modifier = Modifier.height(16.dp))

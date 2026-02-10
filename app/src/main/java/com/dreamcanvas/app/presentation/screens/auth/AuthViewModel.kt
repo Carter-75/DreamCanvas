@@ -24,6 +24,7 @@ class AuthViewModel @Inject constructor(
             is AuthEvent.SignIn -> signIn()
             is AuthEvent.SignUp -> signUp()
             is AuthEvent.SignInAnonymous -> signInAnonymous()
+            is AuthEvent.SignInWithGoogle -> signInWithGoogle()
         }
     }
 
@@ -61,6 +62,18 @@ class AuthViewModel @Inject constructor(
                 _uiState.value = _uiState.value.copy(isLoading = false, isSuccess = true)
             } else {
                  _uiState.value = _uiState.value.copy(isLoading = false, error = result.exceptionOrNull()?.message)
+            }
+        }
+    }
+
+    private fun signInWithGoogle() {
+        viewModelScope.launch {
+            _uiState.value = _uiState.value.copy(isLoading = true, error = null)
+            val result = authRepository.signInWithGoogle()
+            if (result.isSuccess) {
+                _uiState.value = _uiState.value.copy(isLoading = false, isSuccess = true)
+            } else {
+                _uiState.value = _uiState.value.copy(isLoading = false, error = result.exceptionOrNull()?.message)
             }
         }
     }

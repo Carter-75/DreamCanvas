@@ -9,6 +9,7 @@ data class DreamEntryUiState(
     val moods: List<String> = emptyList(), // "Happy", "Scary", etc.
     val generatedImageUrl: String? = null,
     val isGenerating: Boolean = false,
+    val isDownloading: Boolean = false,
     val isSaving: Boolean = false,
     val isSaved: Boolean = false,
     val error: String? = null,
@@ -21,5 +22,7 @@ sealed class DreamEntryEvent {
     data class TranscriptionChanged(val transcription: String) : DreamEntryEvent()
     data class AddMood(val mood: String) : DreamEntryEvent()
     object GenerateImage : DreamEntryEvent()
+    object RegenerateImage : DreamEntryEvent()
+    object DownloadImage : DreamEntryEvent()
     object SaveDream : DreamEntryEvent()
 }

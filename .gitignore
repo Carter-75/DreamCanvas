@@ -1,0 +1,16 @@
+
+# Android/Gradle artifacts
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
+.DS_Store
+*.swp
+captures/
+.externalNativeBuild
+.cxx
+local.properties
+
+# Supabase Auth specifics (if any)
+# (none specific to file artifacts usually, just secrets in local.properties)

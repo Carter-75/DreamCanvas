@@ -1,0 +1,722 @@
+INFO         | Android emulator version 35.6.11.0 (build_id 13610412) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+DEBUG   | Current emulator version 35.6.11 is the same as the required version 35.6.11.
+INFO         | Found AVD name 'Medium_Phone_API_36.0'
+INFO         | Found AVD target architecture: x86_64
+INFO         | argv[0]: 'C:\Users\carte\AppData\Local\Android\Sdk\emulator\emulator.exe'; program directory: 'C:\Users\carte\AppData\Local\Android\Sdk\emulator'
+INFO         | Found systemPath C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\
+V0210 07:51:17.562768   19700 FeatureControlImpl.cpp:164] init, loading C:\Users\carte\AppData\Local\Android\Sdk\emulator\lib\advancedFeatures.ini
+V0210 07:51:19.283279   19700 emugl_config.cpp:232] setCurrentRenderer: host Host
+DEBUG   | autoconfig: -skin 1080x2400
+DEBUG   | autoconfig: -skindir (null)
+WARNING      | Please update the emulator to one that supports the feature(s): VulkanVirtualQueue
+DEBUG   | autoconfig: -kernel C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\kernel-ranchu
+DEBUG   | Target arch = 'x86_64'
+DEBUG   | Auto-detect: Kernel image requires new device naming scheme.
+DEBUG   | Auto-detect: Kernel does not support YAFFS2 partitions.
+DEBUG   | autoconfig: -ramdisk C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\ramdisk.img
+DEBUG   | Using initial system image: C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\system.img
+DEBUG   | Using initial vendor image: C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\vendor.img
+DEBUG   | autoconfig: -data C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\userdata-qemu.img
+DEBUG   | autoconfig: -initdata (null)
+DEBUG   | autoconfig: -cache C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\cache.img
+DEBUG   | autoconfig: -sdcard C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\sdcard.img
+DEBUG   | Physical RAM size: 2048MB
+DEBUG   | VM heap size 336MB is below hardware specified minimum of 512MB,setting it to that value
+DEBUG   | System image is read only
+INFO         | IPv4 server found: 1.1.1.1
+INFO         | Ignore IPv6 address: 305a:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 305a:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 305a:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 4860:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 4860:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 4860:813:1802:0:305a:813:1802:0
+DEBUG   | IPv6 DNS server found: 6066:813:1802:0:305a:813:1802:0
+DEBUG   | IPv6 DNS server found: 6066:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 2878:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 2878:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 2878:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 9080:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 9080:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: 9080:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: b086:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: b086:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: b086:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: a88c:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: a88c:813:1802:0:305a:813:1802:0
+INFO         | Ignore IPv6 address: a88c:813:1802:0:305a:813:1802:0
+DEBUG   | Found 2 DNS servers:
+DEBUG   | 	1.1.1.1
+DEBUG   | 	2600:6c44:447f:97f9::1
+INFO         | Guest GLES Driver: Auto (ext controls)
+library_mode host gpu mode host
+DEBUG   | emuglConfig_get_vulkan_runtime_full_path: Checking for vulkan-1.dll versions
+DEBUG   | querying file version info API...
+DEBUG   | found kernelbase.dll
+DEBUG   | GetFileVersionInfoSizeW found. On Windows 10?
+DEBUG   | GetFileVersionInfoW found. On Windows 10?
+DEBUG   | VerQueryValueW found. Can query file versions
+DEBUG   | querying file version info API...
+DEBUG   | vulkan-1.dll version: 1.4.321.0
+DEBUG   | C:\Users\carte\AppData\Local\Android\Sdk\emulator\lib64\vulkan\vulkan-1.dll version: 5.0.0.1
+DEBUG   | emuglConfig_get_vulkan_runtime_full_path: Using vulkan runtime path: vulkan-1.dll
+DEBUG   | emuglConfig_get_vulkan_hardware_gpu_support_info: Successfully created vulkan instance
+
+DEBUG   | emuglConfig_get_vulkan_hardware_gpu_support_info: Physical devices count is 2
+
+INFO         | emuglConfig_get_vulkan_hardware_gpu_support_info: Found physical GPU 'NVIDIA GeForce RTX 3070 Ti Laptop GPU', type: VK_PHYSICAL_DEVICE_TYPE_DISCRETE_GPU, apiVersion: 1.4.325, driverVersion: 591.86
+
+I0210 07:51:22.733570   19700 opengles.cpp:307] android_startOpenglesRenderer: gpu info
+I0210 07:51:22.733600   19700 opengles.cpp:308] GPU #1
+  Make: 10de
+  Model: NVIDIA GeForce RTX 3070 Ti Laptop GPU
+  Device ID: 24a0
+
+V0210 07:51:22.733670   19700 opengles.cpp:409] gfxstreamFeature:GlPipeChecksum = 1
+V0210 07:51:22.733678   19700 opengles.cpp:409] gfxstreamFeature:Vulkan = 1
+V0210 07:51:22.733683   19700 opengles.cpp:409] gfxstreamFeature:HasSharedSlotsHostMemoryAllocator = 1
+V0210 07:51:22.733687   19700 opengles.cpp:409] gfxstreamFeature:VulkanSnapshots = 0
+V0210 07:51:22.733691   19700 opengles.cpp:409] gfxstreamFeature:NoDelayCloseColorBuffer = 0
+V0210 07:51:22.733696   19700 opengles.cpp:409] gfxstreamFeature:VirtioGpuNativeSync = 0
+V0210 07:51:22.733700   19700 opengles.cpp:409] gfxstreamFeature:VulkanShaderFloat16Int8 = 1
+V0210 07:51:22.733703   19700 opengles.cpp:409] gfxstreamFeature:NativeTextureDecompression = 0
+V0210 07:51:22.733707   19700 opengles.cpp:409] gfxstreamFeature:GuestVulkanOnly = 0
+V0210 07:51:22.733711   19700 opengles.cpp:409] gfxstreamFeature:VulkanNativeSwapchain = 0
+V0210 07:51:22.733715   19700 opengles.cpp:409] gfxstreamFeature:VirtioGpuFenceContexts = 0
+V0210 07:51:22.733718   19700 opengles.cpp:409] gfxstreamFeature:AsyncComposeSupport = 0
+V0210 07:51:22.733722   19700 opengles.cpp:409] gfxstreamFeature:ExternalBlob = 0
+V0210 07:51:22.733726   19700 opengles.cpp:409] gfxstreamFeature:SystemBlob = 0
+V0210 07:51:22.733730   19700 opengles.cpp:409] gfxstreamFeature:GrallocSync = 0
+V0210 07:51:22.733734   19700 opengles.cpp:409] gfxstreamFeature:GlAsyncSwap = 1
+V0210 07:51:22.733738   19700 opengles.cpp:409] gfxstreamFeature:GlDma = 1
+V0210 07:51:22.733742   19700 opengles.cpp:409] gfxstreamFeature:GlDma2 = 0
+V0210 07:51:22.733746   19700 opengles.cpp:409] gfxstreamFeature:GlDirectMem = 1
+V0210 07:51:22.733749   19700 opengles.cpp:409] gfxstreamFeature:GlesDynamicVersion = 1
+V0210 07:51:22.733753   19700 opengles.cpp:409] gfxstreamFeature:PlayStoreImage = 0
+V0210 07:51:22.733757   19700 opengles.cpp:409] gfxstreamFeature:RefCountPipe = 1
+V0210 07:51:22.733760   19700 opengles.cpp:409] gfxstreamFeature:HostComposition = 1
+V0210 07:51:22.733764   19700 opengles.cpp:409] gfxstreamFeature:VulkanNullOptionalStrings = 1
+V0210 07:51:22.733768   19700 opengles.cpp:409] gfxstreamFeature:Yuv420888ToNv21 = 0
+V0210 07:51:22.733771   19700 opengles.cpp:409] gfxstreamFeature:YuvCache = 1
+V0210 07:51:22.733775   19700 opengles.cpp:409] gfxstreamFeature:VulkanIgnoredHandles = 1
+V0210 07:51:22.733779   19700 opengles.cpp:409] gfxstreamFeature:VirtioGpuNext = 0
+V0210 07:51:22.733783   19700 opengles.cpp:409] gfxstreamFeature:VulkanQueueSubmitWithCommands = 1
+V0210 07:51:22.733787   19700 opengles.cpp:409] gfxstreamFeature:VulkanBatchedDescriptorSetUpdate = 0
+V0210 07:51:22.733790   19700 opengles.cpp:409] gfxstreamFeature:Minigbm = 0
+V0210 07:51:22.733794   19700 opengles.cpp:409] gfxstreamFeature:HwcMultiConfigs = 1
+V0210 07:51:22.733798   19700 opengles.cpp:409] gfxstreamFeature:VulkanAllocateDeviceMemoryOnly = 0
+V0210 07:51:22.733801   19700 opengles.cpp:409] gfxstreamFeature:VulkanAllocateHostMemory = 1
+V0210 07:51:22.733805   19700 opengles.cpp:409] gfxstreamFeature:BypassVulkanDeviceFeatureOverrides = 0
+V0210 07:51:22.733809   19700 opengles.cpp:409] gfxstreamFeature:VulkanDebugUtils = 0
+V0210 07:51:22.733812   19700 opengles.cpp:409] gfxstreamFeature:VulkanCommandBufferCheckpoints = 0
+V0210 07:51:22.733816   19700 opengles.cpp:409] gfxstreamFeature:VulkanVirtualQueue = 1
+V0210 07:51:22.733820   19700 opengles.cpp:409] gfxstreamFeature:VulkanRobustness = 0
+I0210 07:51:22.734194   19700 HealthMonitor.cpp:275] HealthMonitor disabled.
+I0210 07:51:22.734369   19700 SharedLibrary.cpp:64] SharedLibrary::open for [vulkan-1.dll]
+I0210 07:51:22.734389   19700 SharedLibrary.cpp:76] SharedLibrary::open for [vulkan-1.dll]: not found in map, open for the first time
+I0210 07:51:22.734397   19700 SharedLibrary.cpp:94] SharedLibrary::open for [vulkan-1.dll] (win32): call LoadLibrary
+I0210 07:51:22.734432   19700 SharedLibrary.cpp:116] SharedLibrary::open succeeded for [vulkan-1.dll]. File name: [C:\WINDOWS\SYSTEM32\vulkan-1.dll]
+I0210 07:51:22.734445   19700 VulkanDispatch.cpp:133] Added library: vulkan-1.dll
+I0210 07:51:22.830723   19700 VkCommonOperations.cpp:1361] Selecting Vulkan device: NVIDIA GeForce RTX 3070 Ti Laptop GPU, Version: 1.4.325
+I0210 07:51:22.907025   19700 VkDecoderGlobalState.cpp:206] Disabling sparse binding feature support
+I0210 07:51:22.907176   19700 SharedLibrary.cpp:76] SharedLibrary::open for [opengl32.dll]: not found in map, open for the first time
+I0210 07:51:22.907191   19700 SharedLibrary.cpp:94] SharedLibrary::open for [opengl32.dll] (win32): call LoadLibrary
+I0210 07:51:22.907233   19700 SharedLibrary.cpp:116] SharedLibrary::open succeeded for [opengl32.dll]. File name: [C:\WINDOWS\SYSTEM32\opengl32.DLL]
+I0210 07:51:23.415846   19700 SharedLibrary.cpp:76] SharedLibrary::open for [libshadertranslator.dll]: not found in map, open for the first time
+I0210 07:51:23.415895   19700 SharedLibrary.cpp:94] SharedLibrary::open for [libshadertranslator.dll] (win32): call LoadLibrary
+I0210 07:51:23.418353   19700 SharedLibrary.cpp:116] SharedLibrary::open succeeded for [libshadertranslator.dll]. File name: [C:\Users\carte\AppData\Local\Android\Sdk\emulator\lib64\libshadertranslator.dll]
+I0210 07:51:23.435574   19700 VkCommonOperations.cpp:1669] Initializing VkEmulation features:
+I0210 07:51:23.435600   19700 VkCommonOperations.cpp:1670]     glInteropSupported: true
+I0210 07:51:23.435607   19700 VkCommonOperations.cpp:1671]     useDeferredCommands: true
+I0210 07:51:23.435612   19700 VkCommonOperations.cpp:1673]     createResourceWithRequirements: true
+I0210 07:51:23.435617   19700 VkCommonOperations.cpp:1675]     useVulkanComposition: false
+I0210 07:51:23.435622   19700 VkCommonOperations.cpp:1677]     useVulkanNativeSwapchain: false
+I0210 07:51:23.435626   19700 VkCommonOperations.cpp:1678]     enable guestRenderDoc: false
+I0210 07:51:23.435631   19700 VkCommonOperations.cpp:1680]     ASTC LDR emulation mode: Gpu
+I0210 07:51:23.435635   19700 VkCommonOperations.cpp:1682]     enable ETC2 emulation: true
+I0210 07:51:23.435639   19700 VkCommonOperations.cpp:1684]     enable Ycbcr emulation: false
+I0210 07:51:23.435644   19700 VkCommonOperations.cpp:1685]     guestVulkanOnly: false
+I0210 07:51:23.435648   19700 VkCommonOperations.cpp:1687]     useDedicatedAllocations: false
+I0210 07:51:23.437414   19700 FrameBuffer.cpp:460] Graphics Adapter Vendor Google (NVIDIA Corporation)
+I0210 07:51:23.437450   19700 FrameBuffer.cpp:461] Graphics Adapter Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 3070 Ti Laptop GPU/PCIe/SSE2)
+I0210 07:51:23.437461   19700 FrameBuffer.cpp:462] Graphics API Version OpenGL ES 3.0 (4.5.0 NVIDIA 591.86)
+I0210 07:51:23.437469   19700 FrameBuffer.cpp:463] Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_OVR_multiview2 GL_EXT_multiview_texture_multisample GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 GL_EXT_texture_buffer 
+I0210 07:51:23.437490   19700 FrameBuffer.cpp:464] Graphics Device Extensions N/A
+I0210 07:51:23.732891   19700 userspace-boot-properties.cpp:760] Userspace boot properties:
+INFO         | emuglConfig_get_vulkan_hardware_gpu_support_info: Found physical GPU 'Intel(R) Iris(R) Xe Graphics', type: VK_PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU, apiVersion: 1.3.250, driverVersion: 0.405.406
+
+INFO         | Enabled VulkanAllocateHostMemory feature for gpu vendor NVIDIA GeForce RTX 3070 Ti Laptop GPU on Linux
+
+INFO         | GPU device local memory = 8017MB
+DEBUG   | GPU emulation enabled using 'host' mode
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasCompatibleHypervisor
+INFO         |      Ok: Hypervisor compatibility to run avd: `Medium_Phone_API_36.0` are met
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `Medium_Phone_API_36.0` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU requirements to run avd: `Medium_Phone_API_36.0` are passed
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Medium_Phone_API_36.0` are met
+DEBUG   | Starting hostapd main loop.
+I0210 07:51:23.732918   19700 userspace-boot-properties.cpp:764]   androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0
+I0210 07:51:23.732929   19700 userspace-boot-properties.cpp:764]   androidboot.dalvik.vm.heapsize=512m
+I0210 07:51:23.732937   19700 userspace-boot-properties.cpp:764]   androidboot.debug.hwui.renderer=skiagl
+I0210 07:51:23.732944   19700 userspace-boot-properties.cpp:764]   androidboot.hardware=ranchu
+I0210 07:51:23.732951   19700 userspace-boot-properties.cpp:764]   androidboot.hardware.gltransport=pipe
+I0210 07:51:23.732957   19700 userspace-boot-properties.cpp:764]   androidboot.hardware.vulkan=ranchu
+I0210 07:51:23.732965   19700 userspace-boot-properties.cpp:764]   androidboot.logcat=*:V
+I0210 07:51:23.733005   19700 userspace-boot-properties.cpp:764]   androidboot.opengles.version=196609
+I0210 07:51:23.733010   19700 userspace-boot-properties.cpp:764]   androidboot.qemu=1
+I0210 07:51:23.733018   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.adb.pubkey=QAAAANdu/tsZm+22p+rHkYYlDAy6voQp2Q1A4wVM91fkS+Up2eJqv/NFT84frbGLN0nyGPk/qfsjiJxIxqIvHNaof8Z/A9K1TZTpU9aG+Km0xVtL7/ZKUi9pAxguFu6ZB6cHaT+YJK5hBIzmyJvRiTaLEoc+XsU+7OaU8Kb4sQw2yN3S6UFFFP82ll0llby9DgjA9HqPZN7wO6TPAt2aZInw22MmxZZoflonpsghH8Jb8JNeFpdm7TtGi0tvu97batQVHcR8BBJn1qx2xI8G3c68gluikiD+iB9WS+xb+zgamE/ipW5geGUtAF8Wwm/t4QAmJMsRjbSVTwIzsjrdR8luI8dP7kW5mGbXLz5ZlYr/YckuYvyt7Wd4YWTSctvWIfXrQof7Lno2Nd4AXZcOplxqUdD7OUAZB4t5gsAnnhtbrsxu0KorPTiLPLyzkU/f19wNpFoIF9U0Rks1ol6PLVjR4fz300MCjv1/5d66qjSgqFEXl0yPjr7toZA062QIjNFM+pA6FoiHzSkjgZfk1HXnGNqkoBrDxh5m2zc4JUhcDJGluDmnjOpnBWVq2/qiW+JHsih2Z8BwGmA80cQ74twPQ5Is20YbsBckrZ7N5kALyhoNzAVtCiGTMglMoDMvUhqgYXwrsf5VSJHNvmOqN4RTWPBogF/lTa4psmxzyFn423+FyyxNcQEAAQA= @unknown
+I0210 07:51:23.733034   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.avd_name=Medium_Phone_API_36.0
+I0210 07:51:23.733041   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.camera_hq_edge_processing=0
+DEBUG   | found magic skin width=1080 height=2400 bpp=16
+
+I0210 07:51:23.733047   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.camera_protocol_ver=1
+DEBUG   | CPU Acceleration: working
+I0210 07:51:23.733053   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.cpuvulkan.version=4202496
+DEBUG   | CPU Acceleration status: AEHD (version 2.2) is installed and usable.
+I0210 07:51:23.733059   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.gltransport.drawFlushInterval=800
+DEBUG   | handleCpuAcceleration: feature check for hvf
+I0210 07:51:23.733065   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.gltransport.name=pipe
+WARNING      | Emulator does not support more than 6 cores. Number of cores set to 6
+DEBUG   | Uwb feature is enabled
+I0210 07:51:23.733070   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.hwcodec.avcdec=2
+DEBUG   | Bluetooth requested by guest
+I0210 07:51:23.733076   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.hwcodec.hevcdec=2
+DEBUG   | started modem simulator host server at port: 61261
+I0210 07:51:23.733082   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.hwcodec.vpxdec=2
+INFO         | Critical: Failed to load opengl32sw (The specified module could not be found.) (:0, )
+I0210 07:51:23.733100   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.settings.system.screen_off_timeout=2147483647
+INFO         | Warning: Software OpenGL failed. Falling back to system OpenGL. (:0, )
+I0210 07:51:23.733105   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.virtiowifi=1
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_btn_xr_environment_living_room_day_clicked() (:0, )
+I0210 07:51:23.733111   19700 userspace-boot-properties.cpp:764]   androidboot.qemu.vsync=60
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_btn_xr_environment_living_room_night_clicked() (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_new_posture_requested(int) (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_dismiss_posture_selection_dialog() (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_new_resizable_requested(PresetEmulatorSizeType) (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_dismiss_resizable_dialog() (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_xr_environment_mode_changed(int) (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_dismiss_xr_environment_mode_dialog() (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_xr_input_mode_changed(int) (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_dismiss_xr_input_mode_dialog() (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_sleep_timer_done() (:0, )
+I0210 07:51:23.733116   19700 userspace-boot-properties.cpp:764]   androidboot.serialno=EMULATOR35X6X11X0
+I0210 07:51:23.733122   19700 userspace-boot-properties.cpp:764]   androidboot.vbmeta.digest=c3fec574c004d42a1ba9007bad5d0e4e9018afeb9ec9c0424f1a6b4f033003fb
+I0210 07:51:23.733130   19700 userspace-boot-properties.cpp:764]   androidboot.vbmeta.hash_alg=sha256
+I0210 07:51:23.733135   19700 userspace-boot-properties.cpp:764]   androidboot.vbmeta.size=6720
+I0210 07:51:23.733141   19700 userspace-boot-properties.cpp:764]   androidboot.veritymode=enforcing
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_unfold_timer_done() (:0, )
+INFO         | Storing crashdata in: C:\Users\carte\AppData\Local\Temp\\AndroidEmulator\emu-crash-35.6.11.db, detection is enabled for process: 54352
+INFO         | Initializing hardware OpenGLES emulation support
+DEBUG   | create display 0
+DEBUG   | setDisplayPose 0 x 0 y 0 w 1080 h 2400 dpi 0
+INFO         | Setting vsync to 60 hz
+INFO         | Sending adb public key [QAAAANdu/tsZm+22p+rHkYYlDAy6voQp2Q1A4wVM91fkS+Up2eJqv/NFT84frbGLN0nyGPk/qfsjiJxIxqIvHNaof8Z/A9K1TZTpU9aG+Km0xVtL7/ZKUi9pAxguFu6ZB6cHaT+YJK5hBIzmyJvRiTaLEoc+XsU+7OaU8Kb4sQw2yN3S6UFFFP82ll0llby9DgjA9HqPZN7wO6TPAt2aZInw22MmxZZoflonpsghH8Jb8JNeFpdm7TtGi0tvu97batQVHcR8BBJn1qx2xI8G3c68gluikiD+iB9WS+xb+zgamE/ipW5geGUtAF8Wwm/t4QAmJMsRjbSVTwIzsjrdR8luI8dP7kW5mGbXLz5ZlYr/YckuYvyt7Wd4YWTSctvWIfXrQof7Lno2Nd4AXZcOplxqUdD7OUAZB4t5gsAnnhtbrsxu0KorPTiLPLyzkU/f19wNpFoIF9U0Rks1ol6PLVjR4fz300MCjv1/5d66qjSgqFEXl0yPjr7toZA062QIjNFM+pA6FoiHzSkjgZfk1HXnGNqkoBrDxh5m2zc4JUhcDJGluDmnjOpnBWVq2/qiW+JHsih2Z8BwGmA80cQ74twPQ5Is20YbsBckrZ7N5kALyhoNzAVtCiGTMglMoDMvUhqgYXwrsf5VSJHNvmOqN4RTWPBogF/lTa4psmxzyFn423+FyyxNcQEAAQA= @unknown]
+INFO         | Android bootconfig:
+INFO         |   androidboot.boot_devices="pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0"
+INFO         |   androidboot.dalvik.vm.heapsize="512m"
+INFO         |   androidboot.debug.hwui.renderer="skiagl"
+INFO         |   androidboot.hardware="ranchu"
+INFO         |   androidboot.hardware.gltransport="pipe"
+INFO         |   androidboot.hardware.vulkan="ranchu"
+INFO         |   androidboot.logcat="*:V"
+INFO         |   androidboot.opengles.version="196609"
+INFO         |   androidboot.qemu="1"
+INFO         |   androidboot.qemu.adb.pubkey="QAAAANdu/tsZm+22p+rHkYYlDAy6voQp2Q1A4wVM91fkS+Up2eJqv/NFT84frbGLN0nyGPk/qfsjiJxIxqIvHNaof8Z/A9K1TZTpU9aG+Km0xVtL7/ZKUi9pAxguFu6ZB6cHaT+YJK5hBIzmyJvRiTaLEoc+XsU+7OaU8Kb4sQw2yN3S6UFFFP82ll0llby9DgjA9HqPZN7wO6TPAt2aZInw22MmxZZoflonpsghH8Jb8JNeFpdm7TtGi0tvu97batQVHcR8BBJn1qx2xI8G3c68gluikiD+iB9WS+xb+zgamE/ipW5geGUtAF8Wwm/t4QAmJMsRjbSVTwIzsjrdR8luI8dP7kW5mGbXLz5ZlYr/YckuYvyt7Wd4YWTSctvWIfXrQof7Lno2Nd4AXZcOplxqUdD7OUAZB4t5gsAnnhtbrsxu0KorPTiLPLyzkU/f19wNpFoIF9U0Rks1ol6PLVjR4fz300MCjv1/5d66qjSgqFEXl0yPjr7toZA062QIjNFM+pA6FoiHzSkjgZfk1HXnGNqkoBrDxh5m2zc4JUhcDJGluDmnjOpnBWVq2/qiW+JHsih2Z8BwGmA80cQ74twPQ5Is20YbsBckrZ7N5kALyhoNzAVtCiGTMglMoDMvUhqgYXwrsf5VSJHNvmOqN4RTWPBogF/lTa4psmxzyFn423+FyyxNcQEAAQA= @unknown"
+INFO         |   androidboot.qemu.avd_name="Medium_Phone_API_36.0"
+INFO         |   androidboot.qemu.camera_hq_edge_processing="0"
+INFO         |   androidboot.qemu.camera_protocol_ver="1"
+INFO         |   androidboot.qemu.cpuvulkan.version="4202496"
+INFO         |   androidboot.qemu.gltransport.drawFlushInterval="800"
+INFO         |   androidboot.qemu.gltransport.name="pipe"
+INFO         |   androidboot.qemu.hwcodec.avcdec="2"
+INFO         |   androidboot.qemu.hwcodec.hevcdec="2"
+INFO         |   androidboot.qemu.hwcodec.vpxdec="2"
+INFO         |   androidboot.qemu.settings.system.screen_off_timeout="2147483647"
+INFO         |   androidboot.qemu.virtiowifi="1"
+INFO         |   androidboot.qemu.vsync="60"
+INFO         |   androidboot.serialno="EMULATOR35X6X11X0"
+INFO         |   androidboot.vbmeta.digest="c3fec574c004d42a1ba9007bad5d0e4e9018afeb9ec9c0424f1a6b4f033003fb"
+INFO         |   androidboot.vbmeta.hash_alg="sha256"
+INFO         |   androidboot.vbmeta.size="6720"
+INFO         |   androidboot.veritymode="enforcing"
+DEBUG   | Found 2 DNS servers:
+DEBUG   | 	1.1.1.1
+DEBUG   | 	2600:6c44:447f:97f9::1
+INFO         | Content of hardware configuration file:
+INFO         | 	hw.cpu.arch = x86_64
+INFO         | 	hw.cpu.ncore = 6
+INFO         | 	hw.ramSize = 2048
+INFO         | 	hw.screen = multi-touch
+INFO         | 	hw.mainKeys = false
+INFO         | 	hw.trackBall = false
+INFO         | 	hw.keyboard = true
+INFO         | 	hw.keyboard.lid = false
+INFO         | 	hw.keyboard.charmap = qwerty2
+INFO         | 	hw.dPad = false
+INFO         | 	hw.rotaryInput = false
+INFO         | 	hw.gsmModem = true
+INFO         | 	hw.gps = true
+INFO         | 	hw.battery = true
+INFO         | 	hw.accelerometer = true
+INFO         | 	hw.accelerometer_uncalibrated = true
+INFO         | 	hw.gyroscope = true
+INFO         | 	hw.audioInput = true
+INFO         | 	hw.audioOutput = true
+INFO         | 	hw.sdCard = true
+INFO         | 	hw.sdCard.path = C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\sdcard.img
+INFO         | 	disk.cachePartition = true
+INFO         | 	disk.cachePartition.path = C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\cache.img
+INFO         | 	disk.cachePartition.size = 66m
+INFO         | 	test.quitAfterBootTimeOut = -1
+INFO         | 	test.delayAdbTillBootComplete = 0
+INFO         | 	test.monitorAdb = 0
+INFO         | 	hw.lcd.width = 1080
+INFO         | 	hw.lcd.height = 2400
+INFO         | 	hw.lcd.depth = 16
+INFO         | 	hw.lcd.circular = false
+INFO         | 	hw.lcd.density = 420
+INFO         | 	hw.lcd.backlight = true
+INFO         | 	hw.lcd.vsync = 60
+INFO         | 	hw.gltransport = pipe
+INFO         | 	hw.gltransport.asg.writeBufferSize = 1048576
+INFO         | 	hw.gltransport.asg.writeStepSize = 4096
+INFO         | 	hw.gltransport.asg.dataRingSize = 32768
+INFO         | 	hw.gltransport.drawFlushInterval = 800
+INFO         | 	hw.displayRegion.0.1.xOffset = -1
+INFO         | 	hw.displayRegion.0.1.yOffset = -1
+INFO         | 	hw.displayRegion.0.1.width = 0
+INFO         | 	hw.displayRegion.0.1.height = 0
+INFO         | 	hw.displayRegion.0.2.xOffset = -1
+INFO         | 	hw.displayRegion.0.2.yOffset = -1
+INFO         | 	hw.displayRegion.0.2.width = 0
+INFO         | 	hw.displayRegion.0.2.height = 0
+INFO         | 	hw.displayRegion.0.3.xOffset = -1
+INFO         | 	hw.displayRegion.0.3.yOffset = -1
+INFO         | 	hw.displayRegion.0.3.width = 0
+INFO         | 	hw.displayRegion.0.3.height = 0
+INFO         | 	hw.display1.width = 0
+INFO         | 	hw.display1.height = 0
+INFO         | 	hw.display1.density = 0
+INFO         | 	hw.display1.xOffset = -1
+INFO         | 	hw.display1.yOffset = -1
+INFO         | 	hw.display1.flag = 0
+INFO         | 	hw.display2.width = 0
+INFO         | 	hw.display2.height = 0
+INFO         | 	hw.display2.density = 0
+INFO         | 	hw.display2.xOffset = -1
+INFO         | 	hw.display2.yOffset = -1
+INFO         | 	hw.display2.flag = 0
+INFO         | 	hw.display3.width = 0
+INFO         | 	hw.display3.height = 0
+INFO         | 	hw.display3.density = 0
+INFO         | 	hw.display3.xOffset = -1
+INFO         | 	hw.display3.yOffset = -1
+INFO         | 	hw.display3.flag = 0
+INFO         | 	hw.multi_display_window = false
+INFO         | 	hw.hotplug_multi_display = false
+INFO         | 	hw.gpu.enabled = true
+INFO         | 	hw.gpu.mode = host
+INFO         | 	hw.initialOrientation = portrait
+INFO         | 	hw.camera.back = virtualscene
+INFO         | 	hw.camera.front = emulated
+INFO         | 	vm.heapSize = 512
+INFO         | 	hw.sensors.light = true
+INFO         | 	hw.sensors.pressure = true
+INFO         | 	hw.sensors.humidity = true
+INFO         | 	hw.sensors.proximity = true
+INFO         | 	hw.sensors.magnetic_field = true
+INFO         | 	hw.sensors.magnetic_field_uncalibrated = true
+INFO         | 	hw.sensors.gyroscope_uncalibrated = true
+INFO         | 	hw.sensors.orientation = true
+INFO         | 	hw.sensors.temperature = true
+INFO         | 	hw.sensors.rgbclight = false
+INFO         | 	hw.sensor.hinge = false
+INFO         | 	hw.sensor.hinge.count = 0
+INFO         | 	hw.sensor.hinge.type = 0
+INFO         | 	hw.sensor.hinge.sub_type = 0
+INFO         | 	hw.sensor.hinge.resizable.config = 1
+INFO         | 	hw.sensor.hinge.fold_to_displayRegion.0.1_at_posture = 1
+INFO         | 	hw.sensor.roll = false
+INFO         | 	hw.sensor.roll.count = 0
+INFO         | 	hw.sensor.roll.resize_to_displayRegion.0.1_at_posture = 6
+INFO         | 	hw.sensor.roll.resize_to_displayRegion.0.2_at_posture = 6
+INFO         | 	hw.sensor.roll.resize_to_displayRegion.0.3_at_posture = 6
+INFO         | 	hw.sensors.heart_rate = false
+INFO         | 	hw.sensors.wrist_tilt = false
+INFO         | 	hw.useext4 = true
+INFO         | 	hw.arc = false
+INFO         | 	hw.arc.autologin = false
+INFO         | 	hw.device.name = medium_phone
+INFO         | 	kernel.path = C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\kernel-ranchu
+INFO         | 	kernel.newDeviceNaming = yes
+INFO         | 	kernel.supportsYaffs2 = no
+INFO         | 	disk.ramdisk.path = C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\ramdisk.img
+INFO         | 	disk.systemPartition.initPath = C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\system.img
+INFO         | 	disk.systemPartition.size = 2211m
+INFO         | 	disk.vendorPartition.initPath = C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\vendor.img
+INFO         | 	disk.vendorPartition.size = 800m
+INFO         | 	disk.dataPartition.path = C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\userdata-qemu.img
+INFO         | 	disk.dataPartition.size = 6g
+INFO         | 	disk.encryptionKeyPartition.path = C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\encryptionkey.img
+INFO         | 	PlayStore.enabled = true
+INFO         | 	avd.name = Medium_Phone_API_36.0
+INFO         | 	avd.id = Medium_Phone_API_36.0
+INFO         | 	fastboot.forceColdBoot = false
+INFO         | 	userdata.useQcow2 = true
+INFO         | 	firstboot.bootFromDownloadableSnapshot = true
+INFO         | 	firstboot.bootFromLocalSnapshot = true
+INFO         | 	firstboot.saveToLocalSnapshot = true
+INFO         | 	android.sdk.root = C:\Users\carte\AppData\Local\Android\Sdk
+INFO         | 	android.avd.home = C:\Users\carte\.android\avd
+INFO         | .
+INFO         | QEMU options list:
+INFO         | 	 argv[00] = "C:\Users\carte\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\qemu-system-x86_64.exe"
+INFO         | 	 argv[01] = "-dns-server"
+INFO         | 	 argv[02] = "1.1.1.1,2600:6c44:447f:97f9::1"
+INFO         | 	 argv[03] = "-mem-path"
+INFO         | 	 argv[04] = "C:\Users\carte\.android\avd\Medium_Phone.avd\snapshots\default_boot\ram.img"
+INFO         | 	 argv[05] = "-mem-file-shared"
+INFO         | 	 argv[06] = "-serial"
+INFO         | 	 argv[07] = "null"
+INFO         | 	 argv[08] = "-device"
+INFO         | 	 argv[09] = "goldfish_pstore,addr=0xff018000,size=0x10000,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\data\misc\pstore\pstore.bin"
+INFO         | 	 argv[10] = "-cpu"
+INFO         | 	 argv[11] = "android64"
+INFO         | 	 argv[12] = "-enable-aehd"
+INFO         | 	 argv[13] = "-smp"
+INFO         | 	 argv[14] = "cores=6"
+INFO         | 	 argv[15] = "-m"
+INFO         | 	 argv[16] = "2048"
+INFO         | 	 argv[17] = "-lcd-density"
+INFO         | 	 argv[18] = "420"
+INFO         | 	 argv[19] = "-nodefaults"
+INFO         | 	 argv[20] = "-kernel"
+INFO         | 	 argv[21] = "C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\kernel-ranchu"
+INFO         | 	 argv[22] = "-initrd"
+INFO         | 	 argv[23] = "C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\initrd"
+INFO         | 	 argv[24] = "-drive"
+INFO         | 	 argv[25] = "if=none,index=0,id=system,if=none,file=C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\system.img,read-only"
+INFO         | 	 argv[26] = "-device"
+INFO         | 	 argv[27] = "virtio-blk-pci,drive=system,modern-pio-notify"
+INFO         | 	 argv[28] = "-drive"
+INFO         | 	 argv[29] = "if=none,index=1,id=cache,if=none,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[30] = "-device"
+INFO         | 	 argv[31] = "virtio-blk-pci,drive=cache,modern-pio-notify"
+INFO         | 	 argv[32] = "-drive"
+INFO         | 	 argv[33] = "if=none,index=2,id=userdata,if=none,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[34] = "-device"
+INFO         | 	 argv[35] = "virtio-blk-pci,drive=userdata,modern-pio-notify"
+INFO         | 	 argv[36] = "-drive"
+INFO         | 	 argv[37] = "if=none,index=3,id=encrypt,if=none,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[38] = "-device"
+INFO         | 	 argv[39] = "virtio-blk-pci,drive=encrypt,modern-pio-notify"
+INFO         | 	 argv[40] = "-drive"
+INFO         | 	 argv[41] = "if=none,index=4,id=vendor,if=none,file=C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\vendor.img,read-only"
+INFO         | 	 argv[42] = "-device"
+INFO         | 	 argv[43] = "virtio-blk-pci,drive=vendor,modern-pio-notify"
+INFO         | 	 argv[44] = "-drive"
+INFO         | 	 argv[45] = "if=none,index=5,id=sdcard,if=none,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\sdcard.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576"
+INFO         | 	 argv[46] = "-device"
+INFO         | 	 argv[47] = "virtio-blk-pci,drive=sdcard,modern-pio-notify"
+INFO         | 	 argv[48] = "-netdev"
+INFO         | 	 argv[49] = "user,id=mynet"
+INFO         | 	 argv[50] = "-device"
+INFO         | 	 argv[51] = "virtio-net-pci,netdev=mynet"
+INFO         | 	 argv[52] = "-chardev"
+INFO         | 	 argv[53] = "null,id=forhvc0"
+INFO         | 	 argv[54] = "-chardev"
+INFO         | 	 argv[55] = "null,id=forhvc1"
+INFO         | 	 argv[56] = "-device"
+INFO         | 	 argv[57] = "virtio-serial-pci,ioeventfd=off"
+INFO         | 	 argv[58] = "-device"
+INFO         | 	 argv[59] = "virtconsole,chardev=forhvc0"
+INFO         | 	 argv[60] = "-device"
+INFO         | 	 argv[61] = "virtconsole,chardev=forhvc1"
+INFO         | 	 argv[62] = "-chardev"
+INFO         | 	 argv[63] = "netsim,id=uwb"
+INFO         | 	 argv[64] = "-device"
+INFO         | 	 argv[65] = "virtconsole,chardev=uwb,name=uwb"
+INFO         | 	 argv[66] = "-chardev"
+INFO         | 	 argv[67] = "netsim,id=bluetooth"
+INFO         | 	 argv[68] = "-device"
+INFO         | 	 argv[69] = "virtserialport,chardev=bluetooth,name=bluetooth"
+INFO         | 	 argv[70] = "-device"
+INFO         | 	 argv[71] = "virtio-serial,ioeventfd=off"
+INFO         | 	 argv[72] = "-chardev"
+INFO         | 	 argv[73] = "socket,port=61258,host=::1,nowait,nodelay,reconnect=10,ipv6,id=modem"
+INFO         | 	 argv[74] = "-device"
+INFO         | 	 argv[75] = "virtserialport,chardev=modem,name=modem"
+INFO         | 	 argv[76] = "-device"
+INFO         | 	 argv[77] = "virtio-rng-pci"
+INFO         | 	 argv[78] = "-show-cursor"
+INFO         | 	 argv[79] = "-device"
+INFO         | 	 argv[80] = "virtio_input_multi_touch_pci_1"
+INFO         | 	 argv[81] = "-device"
+INFO         | 	 argv[82] = "virtio_input_multi_touch_pci_2"
+INFO         | 	 argv[83] = "-device"
+INFO         | 	 argv[84] = "virtio_input_multi_touch_pci_3"
+INFO         | 	 argv[85] = "-device"
+INFO         | 	 argv[86] = "virtio_input_multi_touch_pci_4"
+INFO         | 	 argv[87] = "-device"
+INFO         | 	 argv[88] = "virtio_input_multi_touch_pci_5"
+INFO         | 	 argv[89] = "-device"
+INFO         | 	 argv[90] = "virtio_input_multi_touch_pci_6"
+INFO         | 	 argv[91] = "-device"
+INFO         | 	 argv[92] = "virtio_input_multi_touch_pci_7"
+INFO         | 	 argv[93] = "-device"
+INFO         | 	 argv[94] = "virtio_input_multi_touch_pci_8"
+INFO         | 	 argv[95] = "-device"
+INFO         | 	 argv[96] = "virtio_input_multi_touch_pci_9"
+INFO         | 	 argv[97] = "-device"
+INFO         | 	 argv[98] = "virtio_input_multi_touch_pci_10"
+INFO         | 	 argv[99] = "-device"
+INFO         | 	 argv[100] = "virtio_input_multi_touch_pci_11"
+INFO         | 	 argv[101] = "-device"
+INFO         | 	 argv[102] = "virtio-keyboard-pci"
+INFO         | 	 argv[103] = "-netdev"
+INFO         | 	 argv[104] = "user,id=virtio-wifi,dhcpstart=10.0.2.16"
+INFO         | 	 argv[105] = "-device"
+INFO         | 	 argv[106] = "virtio-wifi-pci,netdev=virtio-wifi"
+INFO         | 	 argv[107] = "-device"
+INFO         | 	 argv[108] = "virtio-vsock-pci,guest-cid=77"
+INFO         | 	 argv[109] = "-L"
+INFO         | 	 argv[110] = "C:\Users\carte\AppData\Local\Android\Sdk\emulator/lib/pc-bios"
+INFO         | 	 argv[111] = "-soundhw"
+INFO         | 	 argv[112] = "virtio-snd-pci"
+INFO         | 	 argv[113] = "-vga"
+INFO         | 	 argv[114] = "none"
+INFO         | 	 argv[115] = "-append"
+INFO         | 	 argv[116] = "8250.nr_uarts=1 clocksource=pit no_timer_check console=0 ndns=2 loop.max_part=7 ramoops.mem_address=0xff018000 ramoops.mem_size=0x10000 memmap=0x10000$0xff018000 printk.devkmsg=on bootconfig"
+INFO         | 	 argv[117] = "-android-hw"
+INFO         | 	 argv[118] = "C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\hardware-qemu.ini"
+INFO         | Concatenated QEMU options: C:\Users\carte\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\qemu-system-x86_64.exe -dns-server 1.1.1.1,2600:6c44:447f:97f9::1 -mem-path C:\Users\carte\.android\avd\Medium_Phone.avd\snapshots\default_boot\ram.img -mem-file-shared -serial null -device goldfish_pstore,addr=0xff018000,size=0x10000,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\data\misc\pstore\pstore.bin -cpu android64 -enable-aehd -smp cores=6 -m 2048 -lcd-density 420 -nodefaults -kernel C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\kernel-ranchu -initrd C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\initrd -drive if=none,index=0,id=system,if=none,file=C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\system.img,read-only -device virtio-blk-pci,drive=system,modern-pio-notify -drive if=none,index=1,id=cache,if=none,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\cache.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-pci,drive=cache,modern-pio-notify -drive if=none,index=2,id=userdata,if=none,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\userdata-qemu.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-pci,drive=userdata,modern-pio-notify -drive if=none,index=3,id=encrypt,if=none,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\encryptionkey.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-pci,drive=encrypt,modern-pio-notify -drive if=none,index=4,id=vendor,if=none,file=C:\Users\carte\AppData\Local\Android\Sdk\system-images\android-36\google_apis_playstore\x86_64\\vendor.img,read-only -device virtio-blk-pci,drive=vendor,modern-pio-notify -drive if=none,index=5,id=sdcard,if=none,file=C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\sdcard.img.qcow2,overlap-check=none,cache=unsafe,l2-cache-size=1048576 -device virtio-blk-pci,drive=sdcard,modern-pio-notify -netdev user,id=mynet -device virtio-net-pci,netdev=mynet -chardev null,id=forhvc0 -chardev null,id=forhvc1 -device virtio-serial-pci,ioeventfd=off -device virtconsole,chardev=forhvc0 -device virtconsole,chardev=forhvc1 -chardev netsim,id=uwb -device virtconsole,chardev=uwb,name=uwb -chardev netsim,id=bluetooth -device virtserialport,chardev=bluetooth,name=bluetooth -device virtio-serial,ioeventfd=off -chardev socket,port=61258,host=::1,nowait,nodelay,reconnect=10,ipv6,id=modem -device virtserialport,chardev=modem,name=modem -device virtio-rng-pci -show-cursor -device virtio_input_multi_touch_pci_1 -device virtio_input_multi_touch_pci_2 -device virtio_input_multi_touch_pci_3 -device virtio_input_multi_touch_pci_4 -device virtio_input_multi_touch_pci_5 -device virtio_input_multi_touch_pci_6 -device virtio_input_multi_touch_pci_7 -device virtio_input_multi_touch_pci_8 -device virtio_input_multi_touch_pci_9 -device virtio_input_multi_touch_pci_10 -device virtio_input_multi_touch_pci_11 -device virtio-keyboard-pci -netdev user,id=virtio-wifi,dhcpstart=10.0.2.16 -device virtio-wifi-pci,netdev=virtio-wifi -device virtio-vsock-pci,guest-cid=77 -L C:\Users\carte\AppData\Local\Android\Sdk\emulator/lib/pc-bios -soundhw virtio-snd-pci -vga none -append "8250.nr_uarts=1 clocksource=pit no_timer_check console=0 ndns=2 loop.max_part=7 ramoops.mem_address=0xff018000 ramoops.mem_size=0x10000 memmap=0x10000$0xff018000 printk.devkmsg=on bootconfig" -android-hw C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\hardware-qemu.ini
+DEBUG   | Android qemu version 35.6.11.0 (build_id 13610412) (CL:N/A)
+DEBUG   | Starting QEMU main loop
+DEBUG   | android_fopen: Failed to open /qemu.conf, err: 2
+DEBUG   | registered 'boot-properties' qemud service
+DEBUG   | Adding boot property: 'ro.opengles.version' = '196609'
+DEBUG   | Adding boot property: 'qemu.sf.fake_camera' = 'front'
+DEBUG   | Adding boot property: 'dalvik.vm.heapsize' = '512m'
+DEBUG   | Adding boot property: 'qemu.hw.mainkeys' = '0'
+DEBUG   | Adding boot property: 'qemu.sf.lcd_density' = '420'
+AEHD is operational
+DEBUG   | control console listening on port 5554, ADB on port 5555
+DEBUG   | goldfish_events.have-dpad: false
+DEBUG   | goldfish_events.have-trackball: false
+DEBUG   | goldfish_events.have-camera: true
+DEBUG   | goldfish_events.have-keyboard: false
+DEBUG   | goldfish_events.have-lidswitch: false
+DEBUG   | goldfish_events.have-tabletmode: false
+DEBUG   | goldfish_events.have-touch: false
+DEBUG   | goldfish_events.have-multitouch: false
+DEBUG   | Adding boot property: 'net.wifi_mac_prefix' = '5554'
+host doesn't support requested feature: CPUID.01H:ECX.xsave [bit 26]
+host doesn't support requested feature: CPUID.01H:ECX.avx [bit 28]
+host doesn't support requested feature: CPUID.01H:ECX.xsave [bit 26]
+host doesn't support requested feature: CPUID.01H:ECX.avx [bit 28]
+host doesn't support requested feature: CPUID.01H:ECX.xsave [bit 26]
+host doesn't support requested feature: CPUID.01H:ECX.avx [bit 28]
+host doesn't support requested feature: CPUID.01H:ECX.xsave [bit 26]
+host doesn't support requested feature: CPUID.01H:ECX.avx [bit 28]
+host doesn't support requested feature: CPUID.01H:ECX.xsave [bit 26]
+host doesn't support requested feature: CPUID.01H:ECX.avx [bit 28]
+host doesn't support requested feature: CPUID.01H:ECX.xsave [bit 26]
+host doesn't support requested feature: CPUID.01H:ECX.avx [bit 28]
+netsimd I 02-10 13:51:23.814 daemon\src\rust_main.rs:98 - netsim artifacts path: "C:\\Users\\carte\\AppData\\Local\\Temp\\netsimd"
+netsimd I 02-10 13:51:23.814 daemon\src\rust_main.rs:101 - NetsimdArgs {
+    fd_startup_str: None,
+    no_cli_ui: true,
+    no_web_ui: true,
+    pcap: false,
+    disable_address_reuse: false,
+    hci_port: None,
+    connector_instance: None,
+    instance: None,
+    logtostderr: false,
+    dev: false,
+    forward_host_mdns: false,
+    vsock: None,
+    config: None,
+    host_dns: Some(
+        "1.1.1.1,2600:6c44:447f:97f9::1",
+    ),
+    http_proxy: None,
+    wifi_tap: None,
+    wifi: None,
+    test_beacons: false,
+    no_test_beacons: false,
+    no_shutdown: false,
+    verbose: false,
+    version: false,
+}
+INFO         | Monitoring duration of emulator setup.
+DEBUG   | Adding boot property: 'qemu.timezone' = 'America/Chicago'
+DEBUG   | android_hw_fingerprint_init: fingerprint qemud listen service initialized
+WARNING      | The emulator now requires a signed jwt token for gRPC access! Use the -grpc flag if you really want an open unprotected grpc port
+INFO         | Using security allow list from: C:\Users\carte\AppData\Local\Android\Sdk\emulator\lib\emulator_access.json
+WARNING      | *** Basic token auth should only be used by android-studio ***
+INFO         | The active JSON Web Key Sets can be found here: C:\Users\carte\AppData\Local\Temp\avd\running\54352\jwks\f5a664aa-cf03-4d2f-904d-3d4e3fd024ea\active.jwk
+INFO         | Scanning C:\Users\carte\AppData\Local\Temp\avd\running\54352\jwks\f5a664aa-cf03-4d2f-904d-3d4e3fd024ea for jwk keys.
+INFO         | Started GRPC server at 127.0.0.1:8554, security: Local, auth: +token
+INFO         | Advertising in: C:\Users\carte\AppData\Local\Temp\avd\running\pid_54352.ini
+DEBUG   | Successfully initialized Wi-Fi
+DEBUG   | emulator_window_fb_rotate
+I0210 07:51:24.055592   10304 FrameBuffer.cpp:2805] Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
+DEBUG   | setDisplayPose 0 x 0 y 0 w 1080 h 2400 dpi 0
+I0210 07:51:24.055972   10304 FrameBuffer.cpp:2818] setDisplayActiveConfig 0
+DEBUG   | Adjusting window size by 0.38x for hw_lcd_density
+DEBUG   |  no root specified: 
+DEBUG   | Path:C:\Users\carte\AppData\Local\Android\Sdk\platform-tools\adb.exe protocol version: 41
+DEBUG   | Found: 1 adb executables
+DEBUG   | Adb: C:\Users\carte\AppData\Local\Android\Sdk\platform-tools\adb.exe
+DEBUG   | Path:C:\Users\carte\AppData\Local\Android\Sdk\platform-tools\adb.exe protocol version: 41
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasCompatibleHypervisor
+INFO         |      Ok: Hypervisor compatibility to run avd: `Medium_Phone_API_36.0` are met
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `Medium_Phone_API_36.0` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU requirements to run avd: `Medium_Phone_API_36.0` are passed
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Medium_Phone_API_36.0` are met
+DEBUG   | config multidisplay with config.ini 0x0 0x0 0x0
+DEBUG   | No acpi ini file provided, using default
+DEBUG   | added one RIL client
+DEBUG   | Crash info: hw.gpu.enabled=yes
+DEBUG   | Crash info: hw.cpu.ncore=10
+DEBUG   | Crash info: avd_space=0
+DEBUG   | Crash info: disk.dataPartition.size=6G
+DEBUG   | Crash info: hw.sensor.hinge=?
+DEBUG   | Crash info: hw.gpu.mode=auto
+DEBUG   | Crash info: hw.lcd.height=2400
+DEBUG   | Crash info: hw.ramSize=2048
+DEBUG   | Crash info: hw.lcd.width=1080
+DEBUG   | Crash info: PlayStore.enabled=true
+DEBUG   | Crash info: cpu_cores=20
+DEBUG   | Crash info: free_ram=29198
+DEBUG   | Crash info: ro.build.fingerprint=??
+DEBUG   | Crash info: sessionId=
+INFO         | Loading snapshot 'default_boot'...
+WARNING      | Client not connected yet. Ignoring message!
+WARNING      | Client not connected yet. Ignoring message!
+WARNING      | Client not connected yet. Ignoring message!
+WARNING      | Unknown XR viewport mode requested: 0, ignored.
+
+WARNING      | Client not connected yet. Ignoring message!
+WARNING      | Client not connected yet. Ignoring message!
+WARNING      | Client not connected yet. Ignoring message!
+WARNING      | Client not connected yet. Ignoring message!
+WARNING      | Client not connected yet. Ignoring message!
+DEBUG   | Adding boot property: 'ro.opengles.version' = '196609'
+DEBUG   | Adding boot property: 'qemu.sf.fake_camera' = 'front'
+DEBUG   | Adding boot property: 'dalvik.vm.heapsize' = '512m'
+DEBUG   | Adding boot property: 'qemu.hw.mainkeys' = '0'
+DEBUG   | Adding boot property: 'qemu.sf.lcd_density' = '420'
+DEBUG   | Adding boot property: 'net.wifi_mac_prefix' = '5554'
+DEBUG   | Adding boot property: 'qemu.timezone' = 'America/Chicago'
+C:\Users\carte\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\qemu-system-x86_64.exe: error while loading state for instance 0x0 of device 'goldfish_pipe'
+WARNING      | Error -5 while loading VM state
+
+WARNING      | Failed to load snapshot 'default_boot'
+WARNING      | adb command 'C:\Users\carte\AppData\Local\Android\Sdk\platform-tools\adb.exe -s emulator-5554 shell am start-foreground-service -e meter on com.android.emulator.radio.config/.MeterService ' failed: 'adb.exe: device offline'
+INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Activated packet streamer for uwb emulation
+DEBUG   | setDisplayPose 0 x -1 y -1 w 1080 h 2400 dpi 420
+DEBUG   | _hwFingerprint_connect: connect finger print listen is called
+DEBUG   | got message from guest system fingerprint HAL
+INFO         | Boot completed in 89887 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+DEBUG   | added one remote client
+DEBUG   | calling ctec from remote
+DEBUG   | Registering pipe service multidisplay
+DEBUG   | MultiDisplayPipe created 000002182B2A50F0
+DEBUG   | MultiDisplayPipe recevied QUERY
+DEBUG   | MultiDisplayPipe send add id 0 width 1080 height 2400 dpi 420 flag 0
+INFO         | IPv4 server found: 1.1.1.1
+INFO         | Ignore IPv6 address: f0ee:1750:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: f0ee:1750:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: f0ee:1750:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 8f5:1750:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 8f5:1750:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 8f5:1750:1802:0:f0ee:1750:1802:0
+DEBUG   | IPv6 DNS server found: 20fb:1750:1802:0:f0ee:1750:1802:0
+DEBUG   | IPv6 DNS server found: 20fb:1750:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: e80c:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: e80c:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: e80c:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 5015:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 5015:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 5015:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 701b:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 701b:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 701b:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 6821:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 6821:1850:1802:0:f0ee:1750:1802:0
+INFO         | Ignore IPv6 address: 6821:1850:1802:0:f0ee:1750:1802:0
+INFO         | IPv4 server found: 1.1.1.1
+INFO         | Ignore IPv6 address: 80c0:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 80c0:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 80c0:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 98c6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 98c6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 98c6:fa4f:1802:0:80c0:fa4f:1802:0
+DEBUG   | IPv6 DNS server found: b0cc:fa4f:1802:0:80c0:fa4f:1802:0
+DEBUG   | IPv6 DNS server found: b0cc:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 78de:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 78de:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 78de:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: e0e6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: e0e6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: e0e6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: ed:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: ed:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: ed:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: f8f2:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: f8f2:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: f8f2:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | IPv4 server found: 1.1.1.1
+INFO         | Ignore IPv6 address: 80c0:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 80c0:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 80c0:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 98c6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 98c6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 98c6:fa4f:1802:0:80c0:fa4f:1802:0
+DEBUG   | IPv6 DNS server found: b0cc:fa4f:1802:0:80c0:fa4f:1802:0
+DEBUG   | IPv6 DNS server found: b0cc:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 78de:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 78de:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: 78de:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: e0e6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: e0e6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: e0e6:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: ed:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: ed:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: ed:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: f8f2:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: f8f2:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Ignore IPv6 address: f8f2:fa4f:1802:0:80c0:fa4f:1802:0
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+INFO         | Warning: Retrying to obtain clipboard. (:0, )
+DEBUG   | Data frame has invalid ether type 0
+DEBUG   | Unexpected ether type: 0. Dump frame: Data (Data)
+
+DEBUG   | Data frame has invalid ether type 0
+DEBUG   | Unexpected ether type: 0. Dump frame: Data (Data)
+
+DEBUG   | Data frame has invalid ether type 0
+DEBUG   | Unexpected ether type: 0. Dump frame: Data (Data)
+
+DEBUG   | Data frame has invalid ether type 0
+DEBUG   | Unexpected ether type: 0. Dump frame: Data (Data)
+
+DEBUG   | Data frame has invalid ether type 0
+DEBUG   | Unexpected ether type: 0. Dump frame: Data (Data)
+
+DEBUG   | Data frame has invalid ether type 0
+DEBUG   | Unexpected ether type: 0. Dump frame: Data (Data)
+

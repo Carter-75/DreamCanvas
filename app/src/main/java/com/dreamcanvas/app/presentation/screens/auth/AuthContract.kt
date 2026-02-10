@@ -18,5 +18,6 @@ sealed class AuthEvent {
     data class PasswordChanged(val password: String) : AuthEvent()
     object SignIn : AuthEvent()
     object SignUp : AuthEvent()
+    object SignInWithGoogle : AuthEvent() // Added Google Sign-In
     object SignInAnonymous : AuthEvent()
 }

@@ -81,6 +81,20 @@ fun AuthScreen(
                 }
                 
                 Spacer(modifier = Modifier.height(8.dp))
+
+                Button(
+                    onClick = { viewModel.onEvent(AuthEvent.SignInWithGoogle) },
+                    modifier = Modifier.fillMaxWidth(),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = MaterialTheme.colorScheme.secondaryContainer,
+                        contentColor = MaterialTheme.colorScheme.onSecondaryContainer
+                    )
+                ) {
+                    // Google Icon would go here ideally
+                    Text("Sign in with Google")
+                }
+                
+                Spacer(modifier = Modifier.height(8.dp))
                 
                 TextButton(onClick = { viewModel.onEvent(AuthEvent.SignInAnonymous) }) {
                     Text("Continue as Guest")

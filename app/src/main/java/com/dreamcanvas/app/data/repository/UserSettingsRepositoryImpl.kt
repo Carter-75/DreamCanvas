@@ -8,9 +8,21 @@ import com.dreamcanvas.app.domain.repository.UserSettingsRepository
 import javax.inject.Inject
 
 class UserSettingsRepositoryImpl @Inject constructor(
-    private val dreamDao: DreamDao
-    // TODO: Inject EncryptionManager for api key
+    private val dreamDao: DreamDao,
+    @dagger.hilt.android.qualifiers.ApplicationContext private val context: android.content.Context
 ) : UserSettingsRepository {
+
+    private val masterKey = androidx.security.crypto.MasterKey.Builder(context)
+        .setKeyScheme(androidx.security.crypto.MasterKey.KeyScheme.AES256_GCM)
+        .build()
+
+    private val sharedPreferences = androidx.security.crypto.EncryptedSharedPreferences.create(
+        context,
+        "secret_shared_prefs",
+        masterKey,
+        androidx.security.crypto.EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
+        androidx.security.crypto.EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
+    )
 
     override suspend fun getUserSettings(userId: String): UserSettings? {
         return dreamDao.getUserSettings(userId)?.toDomain()
@@ -19,14 +31,17 @@ class UserSettingsRepositoryImpl @Inject constructor(
     override suspend fun updateAIProvider(userId: String, provider: AIProvider) {
         val current = dreamDao.getUserSettings(userId) ?: UserSettingsEntity(userId, provider.name, null)
         dreamDao.saveUserSettings(current.copy(aiProvider = provider.name))
-        // TODO: Sync to Supabase
     }
 
     override suspend fun updateApiKey(userId: String, apiKey: String) {
-        // TODO: Encrypt apiKey
-        val encrypted = apiKey // Placeholder for encryption
+        // Store in EncryptedSharedPreferences
+        sharedPreferences.edit().putString("api_key_$userId", apiKey).apply()
+        
+        // Update DB entity to reflect that a key exists (optional, or just keep null in DB)
+        // We'll keep the DB field null or store a flag if needed, but for now just rely on Prefs
         val current = dreamDao.getUserSettings(userId) ?: UserSettingsEntity(userId, "OPENAI", null)
-        dreamDao.saveUserSettings(current.copy(encryptedApiKey = encrypted))
+        // We might want to clear the DB field if it was there
+        dreamDao.saveUserSettings(current.copy(encryptedApiKey = "STORED_IN_SECURE_PREFS")) 
     }
 
     override suspend fun decrementFreeGenerations(userId: String) {
@@ -40,9 +55,7 @@ class UserSettingsRepositoryImpl @Inject constructor(
     }
 
     override suspend fun getApiKey(userId: String): String? {
-        val entity = dreamDao.getUserSettings(userId)
-        // TODO: Decrypt
-        return entity?.encryptedApiKey
+        return sharedPreferences.getString("api_key_$userId", null)
     }
 
     private fun UserSettingsEntity.toDomain() = UserSettings(

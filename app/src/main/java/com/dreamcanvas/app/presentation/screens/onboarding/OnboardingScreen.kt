@@ -29,7 +29,7 @@ val onboardingPages = listOf(
     ),
     OnboardingPage(
         title = "You Choose the AI",
-        description = "Use OpenAI (DALL-E 3) or Banana.dev. Enter your own API key in Settings to control costs directly."
+        description = "Use OpenAI (DALL-E 3) or Google (Imagen). Enter your own API key in Settings to control costs directly."
     ),
     OnboardingPage(
         title = "Visualize Your Dreams",

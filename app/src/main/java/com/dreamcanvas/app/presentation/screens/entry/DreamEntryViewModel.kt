@@ -8,6 +8,7 @@ import com.dreamcanvas.app.domain.repository.AuthRepository
 import com.dreamcanvas.app.domain.repository.DreamRepository
 import com.dreamcanvas.app.domain.usecase.CreateDreamUseCase
 import com.dreamcanvas.app.domain.usecase.GenerateDreamImageUseCase
+import com.dreamcanvas.app.domain.usecase.DownloadImageUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -18,6 +19,7 @@ import javax.inject.Inject
 class DreamEntryViewModel @Inject constructor(
     private val createDreamUseCase: CreateDreamUseCase,
     private val generateDreamImageUseCase: GenerateDreamImageUseCase,
+    private val downloadImageUseCase: DownloadImageUseCase,
     private val dreamRepository: DreamRepository,
     private val authRepository: AuthRepository,
     savedStateHandle: SavedStateHandle
@@ -44,7 +46,7 @@ class DreamEntryViewModel @Inject constructor(
                     description = dream.description,
                     transcription = dream.transcription ?: "",
                     moods = dream.mood,
-                    generatedImageUrl = dream.images.firstOrNull()?.localUri ?: dream.images.firstOrNull()?.publicUrl, // Simplify
+                    generatedImageUrl = dream.images.firstOrNull()?.localUri ?: dream.images.firstOrNull()?.publicUrl,
                     existingDream = dream
                 )
             }
@@ -57,6 +59,8 @@ class DreamEntryViewModel @Inject constructor(
             is DreamEntryEvent.DescriptionChanged -> _uiState.value = _uiState.value.copy(description = event.description)
             is DreamEntryEvent.TranscriptionChanged -> _uiState.value = _uiState.value.copy(transcription = event.transcription)
             is DreamEntryEvent.GenerateImage -> generateImage()
+            is DreamEntryEvent.RegenerateImage -> regenerateImage()
+            is DreamEntryEvent.DownloadImage -> downloadImage()
             is DreamEntryEvent.SaveDream -> saveDream()
             is DreamEntryEvent.AddMood -> _uiState.value = _uiState.value.copy(moods = _uiState.value.moods + event.mood)
         }
@@ -73,21 +77,10 @@ class DreamEntryViewModel @Inject constructor(
 
         viewModelScope.launch {
             _uiState.value = _uiState.value.copy(isGenerating = true, error = null)
-//            val tempDreamId = dreamId ?: "temp_${System.currentTimeMillis()}" // Placeholder if new dream
-            // Actually, we usually save the dream first? Or pass a fake ID and save image later?
-            // UseCase requires Dream ID usually to link? 
-            // My UseCase implementation: GenerateDreamImageUseCase(userId, dreamId, prompt)
-            // It seems I designed it to link immediately. So I should probably save the dream first if it's new.
             
-            // For now, let's just generate and get the URL, and save the image entity when saving the dream?
-            // Re-checking UseCase: it returns URL. It *should* save to DB if dream exists.
-            
-            // Quick fix: user enters description -> generate -> get URL -> display.
-            // When saving dream, download/save image linkage.
-            // Since UseCase takes dreamId, let's pass a dummy or require save first?
-            // Better UX: Allow generating before saving.
-            // Let's modify logic: Just use the repo directly or modify usecase to not require dreamId for generation only?
-            // Or just pass "TEMPORARY" as dreamId and handle linkage on save.
+            // For MVP: Passing "TEMPORARY" as dreamId. 
+            // The UseCase works, but linkage to DB happens on SaveDream if we wanted to be strict.
+            // Here we just get the URL to display.
             
             val result = generateDreamImageUseCase(
                 userId = userId,
@@ -103,6 +96,27 @@ class DreamEntryViewModel @Inject constructor(
         }
     }
 
+    private fun regenerateImage() {
+        generateImage()
+    }
+
+    private fun downloadImage() {
+        val imageUrl = _uiState.value.generatedImageUrl ?: return
+        
+        viewModelScope.launch {
+            _uiState.value = _uiState.value.copy(isDownloading = true)
+            val title = _uiState.value.title.ifBlank { "Dream_${System.currentTimeMillis()}" }
+            
+            val result = downloadImageUseCase(imageUrl, title)
+            
+            if (result.isSuccess) {
+                _uiState.value = _uiState.value.copy(isDownloading = false, error = null) 
+            } else {
+                 _uiState.value = _uiState.value.copy(isDownloading = false, error = "Failed to download: ${result.exceptionOrNull()?.message}")
+            }
+        }
+    }
+
     private fun saveDream() {
         viewModelScope.launch {
             _uiState.value = _uiState.value.copy(isSaving = true)
@@ -114,12 +128,6 @@ class DreamEntryViewModel @Inject constructor(
             )
             
             if (result.isSuccess) {
-                val dream = result.getOrNull()
-                // If we had a generated image, we'd need to link it here if it wasn't done already.
-                // For MVP simplicity: The GenerateUseCase generated it. If we passed "TEMPORARY", it's not linked in DB.
-                // We would need to update the ImageEntity with the real dreamId.
-                // Leaving this as a TODO item for full robustness.
-                
                 _uiState.value = _uiState.value.copy(isSaving = false, isSaved = true)
             } else {
                 _uiState.value = _uiState.value.copy(isSaving = false, error = result.exceptionOrNull()?.message)

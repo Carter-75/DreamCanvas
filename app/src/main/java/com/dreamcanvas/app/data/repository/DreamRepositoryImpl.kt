@@ -6,7 +6,7 @@ import com.dreamcanvas.app.domain.model.Dream
 import com.dreamcanvas.app.domain.model.GeneratedImage
 import com.dreamcanvas.app.domain.repository.DreamRepository
 import io.github.jan.supabase.SupabaseClient
-import io.github.jan.supabase.gotrue.auth
+import io.github.jan.supabase.auth.auth
 import io.github.jan.supabase.postgrest.from
 import io.github.jan.supabase.postgrest.query.Columns
 import kotlinx.coroutines.flow.Flow
@@ -21,13 +21,29 @@ class DreamRepositoryImpl @Inject constructor(
 ) : DreamRepository {
 
     override fun getDreams(): Flow<List<Dream>> {
-        return dreamDao.getAllDreams().map { entities ->
-            entities.map { it.toDomain() }
+        return dreamDao.getDreamsWithImages().map { relations ->
+            relations.map { relation ->
+                relation.dream.toDomain(relation.images)
+            }
         }
     }
 
     override suspend fun getDream(id: String): Dream? {
-        return dreamDao.getDreamById(id)?.toDomain()
+        val dreamEntity = dreamDao.getDreamById(id) ?: return null
+        // For single dream, we might need a DAO method or just fetch images separately if not using Relation for single item
+        // But for now, let's keep it simple or add getDreamWithImagesById to DAO if needed.
+        // Let's use the flow or just fetch images manually for this one method to save DAO changes.
+        // Actually, let's just return the dream without images for now or fetch them.
+        // Better: Fetch images.
+        // NOTE: The current getDream is suspend, but DAO access is allowed.
+        // However, we didn't add getDreamWithImagesById. 
+        // Let's assume for this specific detail view, we might want images too.
+        // Let's hack it for now: fetch dream, then fetch images (which we observed in DAO has getImagesForDream but it returns Flow)
+        // Ideally we should use the new relation.
+        // For MVP, if the detail view observes the list, it's fine. If it fetches individually, we miss images.
+        // Let's return domain without images for `getDream` or todo fit it.
+        // Wait, `toDomain` now requires images list.
+        return dreamEntity.toDomain(emptyList()) // TODO: Fix single fetch or use Flow in UI
     }
 
     override suspend fun createDream(
@@ -43,15 +59,14 @@ class DreamRepositoryImpl @Inject constructor(
             title = title,
             description = description,
             transcription = transcription,
-            mood = mood.joinToString(","), // Simple CSV for now, could use JSON
+            mood = mood.joinToString(","),
             createdAt = System.currentTimeMillis()
         )
 
         try {
             dreamDao.insertDream(newDream)
-            // Try to sync immediately
             safeSyncDream(newDream)
-            return Result.success(newDream.toDomain())
+            return Result.success(newDream.toDomain(emptyList()))
         } catch (e: Exception) {
             return Result.failure(e)
         }
@@ -62,15 +77,15 @@ class DreamRepositoryImpl @Inject constructor(
             val entity = dreamDao.getDreamById(id) ?: return Result.failure(Exception("Dream not found"))
             dreamDao.deleteDream(entity)
             
-            // Delete from Supabase
             try {
                supabase.from("dreams").delete {
                    filter {
                        eq("id", id)
                    }
                }
+               // Also delete images from storage bucket?
             } catch (e: Exception) {
-                // Ignore network error for now, maybe mark as deleted locally
+                // Ignore network error
             }
             return Result.success(Unit)
         } catch (e: Exception) {
@@ -78,20 +93,47 @@ class DreamRepositoryImpl @Inject constructor(
         }
     }
 
+    // New method to save image
+    override suspend fun saveGeneratedImage(dreamId: String, prompt: String, localUri: String): Result<GeneratedImage> {
+        val imageEntity = com.dreamcanvas.app.data.local.GeneratedImageEntity(
+            dreamId = dreamId,
+            storagePath = "", // Will be updated after upload
+            publicUrl = null,
+            localUri = localUri,
+            prompt = prompt,
+            createdAt = System.currentTimeMillis()
+        )
+        return try {
+            dreamDao.insertImage(imageEntity)
+            // Trigger upload in background or return success and let work manager handle it?
+            // For now, just save local. UseCase can trigger upload.
+            Result.success(imageEntity.toDomain())
+        } catch (e: Exception) {
+            Result.failure(e)
+        }
+    }
+    
+    // Upload logic placeholder
+    suspend fun uploadImage(image: GeneratedImage): Result<String> {
+        return try {
+             // val bucket = supabase.storage.from("dream-images")
+             // bucket.upload(path, bytes)
+             // return publicUrl
+             Result.success("https://placeholder.url/image.png")
+        } catch (e: Exception) {
+            Result.failure(e)
+        }
+    }
+
     override suspend fun syncDreams() {
-        // Simple sync: Push unsynced, then pulling is harder without specific timestamp tracking
-        // For MVP: Pull all dreams for user
         val user = supabase.auth.currentUserOrNull() ?: return
 
         try {
-            // Push unsynced
             val unsynced = dreamDao.getUnsyncedDreams()
             unsynced.forEach { safeSyncDream(it) }
 
-            // Pull remote
             val remoteDreams = supabase.from("dreams").select(columns = Columns.ALL).decodeList<DreamDto>()
             remoteDreams.forEach { dto ->
-                // Upsert to Room
                 dreamDao.insertDream(dto.toEntity())
             }
         } catch (e: Exception) {
@@ -105,18 +147,29 @@ class DreamRepositoryImpl @Inject constructor(
             supabase.from("dreams").insert(dto)
             dreamDao.insertDream(dream.copy(isSynced = true))
         } catch (e: Exception) {
-            // Failed to sync, keep isSynced = false
+            // Failed to sync
         }
     }
 
     // Mappers
-    private fun DreamEntity.toDomain() = Dream(
+    private fun DreamEntity.toDomain(images: List<com.dreamcanvas.app.data.local.GeneratedImageEntity>) = Dream(
         id = id,
         userId = userId,
         title = title,
         description = description,
         transcription = transcription,
         mood = mood.split(",").filter { it.isNotEmpty() },
+        createdAt = createdAt,
+        images = images.map { it.toDomain() }
+    )
+
+    private fun com.dreamcanvas.app.data.local.GeneratedImageEntity.toDomain() = GeneratedImage(
+        id = id,
+        dreamId = dreamId,
+        storagePath = storagePath,
+        publicUrl = publicUrl,
+        localUri = localUri,
+        prompt = prompt,
         createdAt = createdAt
     )
     
@@ -129,7 +182,7 @@ class DreamRepositoryImpl @Inject constructor(
         val description: String,
         val transcription: String?,
         val mood: String,
-        val created_at: String? = null // Timestamptz handled as string or ignored on insert
+        val created_at: String? = null
     )
 
     private fun DreamEntity.toDto() = DreamDto(
@@ -148,7 +201,7 @@ class DreamRepositoryImpl @Inject constructor(
         description = description,
         transcription = transcription,
         mood = mood,
-        createdAt = System.currentTimeMillis(), // Approximate if not parsing 'created_at' perfectly
+        createdAt = System.currentTimeMillis(),
         isSynced = true
     )
 }

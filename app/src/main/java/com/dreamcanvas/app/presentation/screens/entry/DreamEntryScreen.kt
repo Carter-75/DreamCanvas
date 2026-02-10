@@ -105,8 +105,7 @@ fun DreamEntryScreen(
                 label = { Text("Dream Description") },
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(200.dp),
-                textAlign = androidx.compose.ui.text.style.TextAlign.Start
+                    .height(200.dp)
             )
             
             Spacer(modifier = Modifier.height(16.dp))
@@ -133,6 +132,35 @@ fun DreamEntryScreen(
                         .height(300.dp),
                     contentScale = ContentScale.Crop
                 )
+                
+                Spacer(modifier = Modifier.height(8.dp))
+                
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceEvenly
+                ) {
+                    OutlinedButton(
+                        onClick = { viewModel.onEvent(DreamEntryEvent.RegenerateImage) },
+                        enabled = !uiState.isGenerating
+                    ) {
+                        if (uiState.isGenerating) {
+                             CircularProgressIndicator(modifier = Modifier.size(16.dp))
+                        } else {
+                            Text("Regenerate")
+                        }
+                    }
+                    
+                    OutlinedButton(
+                        onClick = { viewModel.onEvent(DreamEntryEvent.DownloadImage) },
+                        enabled = !uiState.isDownloading
+                    ) {
+                         if (uiState.isDownloading) {
+                             CircularProgressIndicator(modifier = Modifier.size(16.dp))
+                        } else {
+                            Text("Download")
+                        }
+                    }
+                }
             }
             
             uiState.error?.let { error ->

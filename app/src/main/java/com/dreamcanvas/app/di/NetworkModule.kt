@@ -1,6 +1,6 @@
 package com.dreamcanvas.app.di
 
-import com.dreamcanvas.app.data.remote.BananaApi
+import com.dreamcanvas.app.data.remote.GoogleGeminiApi
 import com.dreamcanvas.app.data.remote.OpenAIApi
 import dagger.Module
 import dagger.Provides
@@ -31,19 +31,21 @@ object NetworkModule {
         return retrofit.create(OpenAIApi::class.java)
     }
 
+
+
     @Provides
     @Singleton
-    @Named("Banana")
-    fun provideBananaRetrofit(): Retrofit {
+    @Named("Google")
+    fun provideGoogleRetrofit(): Retrofit {
         return Retrofit.Builder()
-            .baseUrl("https://api.banana.dev/")
-            .addConverterFactory(GsonConverterFactory.create())
-            .build()
+        .baseUrl("https://generativelanguage.googleapis.com/")
+        .addConverterFactory(GsonConverterFactory.create())
+        .build()
     }
 
     @Provides
     @Singleton
-    fun provideBananaApi(@Named("Banana") retrofit: Retrofit): BananaApi {
-        return retrofit.create(BananaApi::class.java)
+    fun provideGoogleGeminiApi(@Named("Google") retrofit: Retrofit): GoogleGeminiApi {
+        return retrofit.create(GoogleGeminiApi::class.java)
     }
 }
