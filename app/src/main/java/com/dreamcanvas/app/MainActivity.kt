@@ -15,17 +15,30 @@ import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
+
+    @javax.inject.Inject
+    lateinit var authRepository: com.dreamcanvas.app.domain.repository.AuthRepository
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            DreamCanvasTheme {
+            com.dreamcanvas.app.presentation.theme.DreamCanvasTheme {
                 // A surface container using the 'background' color from the theme
-                Surface(
+                androidx.compose.material3.Surface(
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    // TODO: Set up Navigation Graph here
-                    Greeting("DreamCanvas User")
+                    val navController = androidx.navigation.compose.rememberNavController()
+                    val startDestination = if (authRepository.currentUserId != null) {
+                         com.dreamcanvas.app.presentation.navigation.Screen.Home.route
+                    } else {
+                         com.dreamcanvas.app.presentation.navigation.Screen.Auth.route
+                    }
+                    
+                    com.dreamcanvas.app.presentation.navigation.DreamCanvasNavGraph(
+                        navController = navController,
+                        startDestination = startDestination
+                    )
                 }
             }
         }

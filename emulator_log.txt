@@ -720,3 +720,36 @@ DEBUG   | Unexpected ether type: 0. Dump frame: Data (Data)
 DEBUG   | Data frame has invalid ether type 0
 DEBUG   | Unexpected ether type: 0. Dump frame: Data (Data)
 
+DEBUG   | Data frame has invalid ether type 0
+DEBUG   | Unexpected ether type: 0. Dump frame: Data (Data)
+
+INFO         | Wait for emulator (pid 54352) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+DEBUG   | Saving state on exit with session uptime 2415927 ms
+INFO         | Saving with gfxstream=1
+DEBUG   | Error reading from client fd: error
+DEBUG   | Done with QEMU main loop
+DEBUG   | No client connected yet.
+DEBUG   | User configuration saved to C:\Users\carte\.android\avd\..\avd\Medium_Phone.avd\emulator-user.ini
+DEBUG   | sending STOP to modem simulator host server
+DEBUG   | received exit request from parent process
+DEBUG   | Hostapd main loop has stopped.
+DEBUG   | requested to exit now
+DEBUG   | waiting for monitor thread to join
+INFO         | emuDirName: 'C:\Users\carte\AppData\Local\Android\Sdk\emulator'
+INFO         | try dir C:\Users\carte\AppData\Local\Android\Sdk\emulator
+INFO         | Trying emulator path 'C:\Users\carte\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\qemu-system-x86_64.exe'
+INFO         | Found target-specific 64-bit emulator binary: C:\Users\carte\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\qemu-system-x86_64.exe
+INFO         | Adding library search path: 'C:\Users\carte\AppData\Local\Android\Sdk\emulator\lib64'
+INFO         | Adding library search path: 'C:\Users\carte\AppData\Local\Android\Sdk\emulator\lib64\gles_swiftshader'
+INFO         | Adding library search path: 'C:\Users\carte\AppData\Local\Android\Sdk\emulator\lib64\vulkan'
+INFO         | Quoted param: [C:\Users\carte\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\qemu-system-x86_64.exe]
+INFO         | Quoted param: [-avd]
+INFO         | Quoted param: [Medium_Phone_API_36.0]
+INFO         | Quoted param: [-verbose]
+DEBUG   | emulator: Running :C:\Users\carte\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\qemu-system-x86_64.exe
+DEBUG   | qemu backend: argv[00] = "C:\Users\carte\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\qemu-system-x86_64.exe"
+DEBUG   | qemu backend: argv[01] = "-avd"
+DEBUG   | qemu backend: argv[02] = "Medium_Phone_API_36.0"
+DEBUG   | qemu backend: argv[03] = "-verbose"
+DEBUG   | Concatenated backend parameters:  C:\Users\carte\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\qemu-system-x86_64.exe -avd Medium_Phone_API_36.0 -verbose
